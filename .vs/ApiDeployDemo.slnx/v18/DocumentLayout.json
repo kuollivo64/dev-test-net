@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BancoSol\\ApiDeployDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B036FB55-37B0-0F28-538D-2BE856CC6339}|ApiDeployDemo.Api\\ApiDeployDemo.Api.csproj|d:\\bancosol\\apideploydemo\\apideploydemo.api\\.dockerignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{B036FB55-37B0-0F28-538D-2BE856CC6339}|ApiDeployDemo.Api\\ApiDeployDemo.Api.csproj|solutionrelative:apideploydemo.api\\.dockerignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B036FB55-37B0-0F28-538D-2BE856CC6339}|ApiDeployDemo.Api\\ApiDeployDemo.Api.csproj|d:\\bancosol\\apideploydemo\\apideploydemo.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B036FB55-37B0-0F28-538D-2BE856CC6339}|ApiDeployDemo.Api\\ApiDeployDemo.Api.csproj|solutionrelative:apideploydemo.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".dockerignore",
+              "DocumentMoniker": "D:\\BancoSol\\ApiDeployDemo\\ApiDeployDemo.Api\\.dockerignore",
+              "RelativeDocumentMoniker": "ApiDeployDemo.Api\\.dockerignore",
+              "ToolTip": "D:\\BancoSol\\ApiDeployDemo\\ApiDeployDemo.Api\\.dockerignore",
+              "RelativeToolTip": "ApiDeployDemo.Api\\.dockerignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-01T04:27:31.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\BancoSol\\ApiDeployDemo\\ApiDeployDemo.Api\\Dockerfile",
+              "RelativeDocumentMoniker": "ApiDeployDemo.Api\\Dockerfile",
+              "ToolTip": "D:\\BancoSol\\ApiDeployDemo\\ApiDeployDemo.Api\\Dockerfile",
+              "RelativeToolTip": "ApiDeployDemo.Api\\Dockerfile",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAswA0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-01T04:26:43.171Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
