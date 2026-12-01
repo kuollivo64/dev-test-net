@@ -1,0 +1,11 @@
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Domain\bin\Debug\net10.0\ApiDeployDemo.Domain.deps.json
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Domain\bin\Debug\net10.0\ApiDeployDemo.Domain.dll
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Domain\bin\Debug\net10.0\ApiDeployDemo.Domain.pdb
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Domain\obj\Debug\net10.0\ApiDeployDemo.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Domain\obj\Debug\net10.0\ApiDeployDemo.Domain.AssemblyInfoInputs.cache
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Domain\obj\Debug\net10.0\ApiDeployDemo.Domain.AssemblyInfo.cs
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Domain\obj\Debug\net10.0\ApiDeployDemo.Domain.csproj.CoreCompileInputs.cache
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Domain\obj\Debug\net10.0\ApiDeployDemo.Domain.dll
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Domain\obj\Debug\net10.0\refint\ApiDeployDemo.Domain.dll
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Domain\obj\Debug\net10.0\ApiDeployDemo.Domain.pdb
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Domain\obj\Debug\net10.0\ref\ApiDeployDemo.Domain.dll

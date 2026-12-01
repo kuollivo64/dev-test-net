@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ApiDeployDemo.Api/ApiDeployDemo.Api.csproj" />
+  <Project Path="ApiDeployDemo.Application/ApiDeployDemo.Application.csproj" />
+  <Project Path="ApiDeployDemo.Domain/ApiDeployDemo.Domain.csproj" />
+  <Project Path="ApiDeployDemo.Infrastructure/ApiDeployDemo.Infrastructure.csproj" />
+</Solution>

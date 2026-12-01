@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "VB24A5sn12c=",
+  "success": true,
+  "projectFilePath": "D:\\BancoSol\\ApiDeployDemo\\ApiDeployDemo.Infrastructure\\ApiDeployDemo.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Yhesus\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.0\\microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\Yhesus\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\11.0.0\\microsoft.extensions.logging.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\Yhesus\\.nuget\\packages\\npgsql\\11.0.0\\npgsql.11.0.0.nupkg.sha512",
+    "C:\\Users\\Yhesus\\.nuget\\packages\\system.diagnostics.diagnosticsource\\11.0.0\\system.diagnostics.diagnosticsource.11.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# .NET
+**/bin/
+**/obj/
+
+# VS Code
+.vscode/
+
+# Secretos y configuración local
+.env
+appsettings.Development.json

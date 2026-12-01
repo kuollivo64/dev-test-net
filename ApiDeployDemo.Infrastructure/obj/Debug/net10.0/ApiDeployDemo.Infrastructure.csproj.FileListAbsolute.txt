@@ -1,0 +1,17 @@
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\bin\Debug\net10.0\ApiDeployDemo.Infrastructure.deps.json
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\bin\Debug\net10.0\ApiDeployDemo.Infrastructure.dll
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\bin\Debug\net10.0\ApiDeployDemo.Infrastructure.pdb
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\bin\Debug\net10.0\ApiDeployDemo.Application.dll
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\bin\Debug\net10.0\ApiDeployDemo.Domain.dll
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\bin\Debug\net10.0\ApiDeployDemo.Application.pdb
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\bin\Debug\net10.0\ApiDeployDemo.Domain.pdb
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\obj\Debug\net10.0\ApiDeployDemo.Infrastructure.csproj.AssemblyReference.cache
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\obj\Debug\net10.0\ApiDeployDemo.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\obj\Debug\net10.0\ApiDeployDemo.Infrastructure.AssemblyInfoInputs.cache
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\obj\Debug\net10.0\ApiDeployDemo.Infrastructure.AssemblyInfo.cs
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\obj\Debug\net10.0\ApiDeployDemo.Infrastructure.csproj.CoreCompileInputs.cache
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\obj\Debug\net10.0\ApiDeplo.A99249D0.Up2Date
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\obj\Debug\net10.0\ApiDeployDemo.Infrastructure.dll
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\obj\Debug\net10.0\refint\ApiDeployDemo.Infrastructure.dll
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\obj\Debug\net10.0\ApiDeployDemo.Infrastructure.pdb
+D:\BancoSol\ApiDeployDemo\ApiDeployDemo.Infrastructure\obj\Debug\net10.0\ref\ApiDeployDemo.Infrastructure.dll
